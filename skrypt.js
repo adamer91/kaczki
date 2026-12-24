@@ -15,7 +15,15 @@ function pokazGatunek(karta) {
 for (const karta of karty) {
   karta.querySelector("button").onclick = () => pokazGatunek(karta);
 }
-document.querySelector("#okladka").onclick = () => pokazGatunek(karty[0]);
+document.querySelector("#okladka").onclick = () => {
+  okno.querySelector("img").src = "zdjecia/pekin.jpg";
+  okno.querySelector("img").alt = "Kaczka pekińska";
+  okno.querySelector("h2").textContent = "Kaczka pekińska";
+  okno.querySelector("i").textContent = "Anas platyrhynchos domesticus";
+  okno.querySelector("p").textContent =
+    "Kaczka pekińska to rasa kaczki domowej pochodząca z Chin. Charakteryzuje się białym upierzeniem, masywną budową ciała i żółtopomarańczowym dziobem.";
+  okno.showModal();
+};
 document.querySelector("#zamknij").onclick = () => okno.close();
 okno.onclick = (zdarzenie) => {
   if (zdarzenie.target === okno) okno.close();
