@@ -112,7 +112,7 @@ body:has(dialog[open]) { overflow:hidden }
 }
 @media(max-width: 670px) {
   header {
-    background: linear-gradient(#0b241c80, transparent 22%, transparent 32%, #102b21 55%), url("zdjecia/okladka.png") 82% top / auto 56% no-repeat, #102b21;
+    background: linear-gradient(#0b241c80, transparent 22%, transparent 32%, #102b21 55%), url("zdjecia/pekin.jpg") 82% top / auto 56% no-repeat, #102b21;
     min-height: 650px;
   }
   .powitanie { padding-top: clamp(245px, 54vw, 310px); padding-bottom:38px }
