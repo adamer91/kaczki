@@ -22,7 +22,7 @@ header {
   background:
     linear-gradient(90deg, #051c16b5, transparent 62%),
     linear-gradient(#05190fb3, transparent 28%, transparent 70%, #041c1599),
-    url("zdjecia/okladka.png") center 35% / cover;
+    url("zdjecia/pekin.jpg") center 35% / cover;
   color: white;
   min-height: clamp(535px, 42vw, 760px);
   display: flex;
