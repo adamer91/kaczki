@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Ten tytuł zobaczysz na karcie przeglądarki. -->
+  <title>Świat kaczek | Kaczy atlas</title>
+  <meta name="description" content="Jak rozpoznać krzyżówkę, mandarynkę i czernicę? Zdjęcia, historia i ciekawostki o kaczkach.">
+  <link rel="stylesheet" href="styl.css">
+  <script src="skrypt.js" defer></script>
+</head>
+<body>
+  <header id="start">
+    <nav class="kontener" aria-label="Nawigacja główna">
+      <a class="logo" href="#start">
+        <svg viewBox="0 0 68 52" width="57" aria-hidden="true">
+          <path fill="#f7bb45" d="M47 11q3 3 14 4 5 1 1 4l-16 1z"/>
+          <path fill="currentColor" d="M7 21q9 5 19 3c6-1 7-5 5-10C27 3 45-3 49 9q2 6-4 10c-4 4 9 10 5 17Q48 40 42 41H21Q8 38 5 26l7 3z"/>
+          <circle fill="#152c23" cx="43" cy="10" r="2"/>
+          <path d="M14 30q12 4 22-4Q32 37 14 30M32 20q4 4 12 2l1 2q-9 3-14-2" fill="#183329"/>
+          <path d="M6 45h51M16 50h26" fill="none" stroke="#f7bb45" stroke-width="2.3" stroke-linecap="round"/>
+        </svg>
+        Kaczy atlas
+      </a>
+      <button id="menu" aria-expanded="false" aria-controls="linki">Menu</button>
+      <div id="linki">
+        <a href="#start" aria-current="location">Start</a>
+        <a href="#gatunki">Gatunki</a>
+        <a href="#historia">Historia</a>
+        <a href="#ciekawostki">Ciekawostki</a>
+        <a class="autor" href="#autor">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M4.5 21v-2a7.5 6 0 0 1 15 0v2"/></svg>
+          O autorze
+        </a>
+      </div>
+    </nav>
+
+    <div class="kontener powitanie">
+      <!-- ZADANIE 1. Zmień tekst między <h1> i </h1>. -->
+      <!-- Aby zmienić oba portrety, zastąp plik zdjecia/adam.jpg. -->
+      <a class="podpis wizytowka" href="#autor">
+        <img class="portret" src="zdjecia/adam.jpg" alt="" width="50" height="50">
+        Autor · Adam
+      </a>
+      <h1>Świat kaczek</h1>
+      <p class="wstep">Która kaczka mieszka w dziupli, a która ma dziób jak sito? Poznaj sześć gatunków z bliska.</p>
+      <a class="przycisk" href="#gatunki">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9 5 4h4l1 6v7a4 4 0 0 1-8 0l1-8m18 0-2-5h-4l-1 6v7a4 4 0 0 0 8 0l-1-8M10 10h4m-4 4h4M6 4V2m12 2V2"/><circle cx="6" cy="17" r="4"/><circle cx="18" cy="17" r="4"/></svg>
+        Poznaj gatunki
+      </a>
+    </div>
+    <div class="kontener etykieta">
+      <button id="okladka" aria-label="Czytaj o krzyżówce">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5m0-9v.5"/></svg>
+        Krzyżówka <i>Anas platyrhynchos</i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="kontener" id="gatunki">
+      <div class="naglowek">
+        <h2>Gatunki kaczek</h2>
+        <label class="szukaj">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="szukaj" aria-label="Szukaj gatunku" placeholder="Szukaj gatunku…">
+        </label>
+      </div>
+      <div class="atlas">
+        <!-- ZADANIE 2. Zmień opis w <p> lub nazwę zdjęcia w src.
+             Cały blok od <article> do </article> to jeden gatunek. -->
+        <article>
+          <img src="zdjecia/krzyzowka.jpg" alt="Samiec krzyżówki z zieloną głową i żółtym dziobem">
+          <h3><button>Krzyżówka</button></h3>
+          <i>Anas platyrhynchos</i>
+          <p>Spójrz na szyję samca. W szacie godowej cienka biała obroża oddziela zieloną głowę od kasztanowej piersi. Brązowa, nakrapiana samica łatwo znika wśród suchych trzcin.</p>
+        </article>
+        <article>
+          <img src="zdjecia/mandarynka.jpg" alt="Samiec mandarynki z pomarańczowymi piórami przypominającymi żagle">
+          <h3><button>Mandarynka</button></h3>
+          <i>Aix galericulata</i>
+          <p>Dwa pomarańczowe „żagle” na grzbiecie samca to pióra skrzydeł. Samicę rozpoznasz po jasnej obrączce wokół oka i delikatnej białej kresce biegnącej w stronę karku.</p>
+        </article>
+        <!-- Ćwiczenie 5. Zmień czernica.jpg na portret.jpg -->
+        <article>
+          <img src="zdjecia/czernica.jpg" alt="Czarno-biały samiec czernicy z żółtym okiem i czubem">
+          <h3><button>Czernica</button></h3>
+          <i>Aythya fuligula</i>
+          <p>Ciemny czub opadający na kark wygląda jak mała kitka. U samca kontrast między białymi bokami a czarnym grzbietem widać nawet z daleka. Czernica nurkuje w poszukiwaniu pokarmu.</p>
+        </article>
+        <article>
+          <img src="zdjecia/cyraneczka.jpg" alt="Cyraneczka z kasztanową głową i barwną smugą wokół oka">
+          <h3><button>Cyraneczka</button></h3>
+          <i>Anas crecca</i>
+          <p>Jest wyraźnie mniejsza od krzyżówki. Przez kasztanową głowę samca biegnie szeroki zielony pas. Gdy cyraneczka rozłoży skrzydła, wypatruj na nich połyskujących zielonych pól.</p>
+        </article>
+        <article>
+          <img src="zdjecia/plaskonos.jpg" alt="Płaskonos z długim, szerokim dziobem na powierzchni wody">
+          <h3><button>Płaskonos</button></h3>
+          <i>Spatula clypeata</i>
+          <p>Zieloną głową samiec przypomina krzyżówkę. Zdradza go ciemny dziób, który rozszerza się na końcu jak łopatka. Ma też białą pierś i rdzawe boki.</p>
+        </article>
+        <article>
+          <img src="zdjecia/gagol.jpg" alt="Głowa gągoła ze złotym okiem i okrągłą białą plamką">
+          <h3><button>Gągoł</button></h3>
+          <i>Bucephala clangula</i>
+          <p>Samiec ma złociste oko, a między nim a dziobem dużą okrągłą białą plamkę. Samica ma czekoladowobrązową głowę i szary tułów. Obserwuj, jak ten ptak znika pod wodą podczas żerowania.</p>
+        </article>
+      </div>
+      <p id="brak" role="status" hidden>Nie ma takiego gatunku w atlasie. Spróbuj wpisać „gągoł” lub „Anas”.</p>
+    </section>
+
+    <section id="historia">
+      <div class="kontener duet">
+        <img src="zdjecia/historia.png" alt="Ilustracja pary krzyżówek nad wodą w stylu dawnego atlasu" loading="lazy">
+        <div>
+          <p class="podpis">Historia</p>
+          <h2>Od stawu do zagrody</h2>
+          <p>Co łączy białą kaczkę z wiejskiego podwórka z kolorowym kaczorem z parku? Większość ras kaczek domowych wywodzi się od krzyżówki. Jednym z miejsc, gdzie ludzie ją udomowili, były południowe Chiny.</p>
+          <p>Za oceanem ta historia potoczyła się inaczej. Jeszcze przed przybyciem Kolumba mieszkańcy Ameryki Środkowej i Południowej udomowili miejscowy gatunek, kaczkę piżmową. U dorosłego samca łatwo zauważyć czerwone narośla wokół dzioba.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="ciekawostki" class="kontener duet">
+      <div>
+        <p class="podpis">Ciekawostki</p>
+        <h2>Czy wiesz, że…</h2>
+      </div>
+      <div>
+        <!-- ZADANIE 3. Skopiuj jeden blok <details> i wpisz własne pytanie oraz odpowiedź. -->
+        <details open>
+          <summary>Kto tak głośno kwacze?</summary>
+          <p>Znajome „kwa, kwa” to głos samicy krzyżówki. Kaczor odzywa się ciszej i bardziej chrapliwie. Następnym razem spróbuj rozpoznać, który ptak się odzywa, zanim na niego spojrzysz.</p>
+        </details>
+        <details>
+          <summary>Jak mały gągoł schodzi z drzewa?</summary>
+          <p>Skacze! Samica gniazduje w dziupli, czasem wiele metrów nad ziemią. Kiedy woła spod drzewa, pokryte puchem pisklęta wyskakują z otworu jedno po drugim. Nie potrafią jeszcze latać.</p>
+        </details>
+        <details>
+          <summary>Po co płaskonosowi tak szeroki dziób?</summary>
+          <p>Wzdłuż jego krawędzi rosną drobne blaszki. Gdy ptak nabiera wody i wypuszcza ją przez takie sito, w dziobie zostają między innymi nasiona i małe skorupiaki.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer id="autor">
+    <div class="kontener">
+      <div class="profil">
+        <img class="portret" src="zdjecia/adam.jpg" alt="Adam, autor atlasu" width="158" height="158">
+        <div>
+          <p class="podpis">O autorze</p>
+          <h2>Adam</h2>
+          <p>Zebrałem tu sześć gatunków kaczek, które możesz rozpoznać po kilku szczegółach. Na początek przyjrzyj się dziobom krzyżówki i płaskonosa.</p>
+        </div>
+      </div>
+      <details>
+        <summary>Źródła i autorzy zdjęć</summary>
+        <p>Fotografie pochodzą z Wikimedia Commons. W atlasie są pomniejszone, a na kartach także kadrowane. Każde zdjęcie zachowuje podaną licencję. Okładka i ilustracja historyczna powstały z pomocą AI.</p>
+        <ul>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Male_mallard.jpg">Krzyżówka</a> — Calibas, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Mandarinente_männlich.JPG">Mandarynka</a> — 3268zauber, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Tufted_duck_(aythya_fuligula).JPG">Czernica</a> — Charles J. Sharp, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Teal_male_(54310739035).jpg">Cyraneczka</a> — Andrey Gulivanov, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Bommer_Weiher_-_Erpel_der_Löffelente.jpg">Płaskonos</a> — JoachimKohler-HB, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Bucephala_clangula_male.jpg">Gągoł</a> — Francis C. Franklin, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+          <li><a href="https://commons.wikimedia.org/wiki/File:Tufted_Duck_09_05_2025_02.jpg">Portret czernicy</a> — Alexis Lours, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+        </ul>
+        <p>Opisy gatunków według RSPB —
+          <a href="https://www.rspb.org.uk/birds-and-wildlife/mallard">krzyżówka</a>,
+          <a href="https://www.rspb.org.uk/birds-and-wildlife/mandarin-duck">mandarynka</a>,
+          <a href="https://www.rspb.org.uk/birds-and-wildlife/tufted-duck">czernica</a>,
+          <a href="https://www.rspb.org.uk/birds-and-wildlife/teal">cyraneczka</a>,
+          <a href="https://www.rspb.org.uk/birds-and-wildlife/shoveler">płaskonos</a> i
+          <a href="https://www.rspb.org.uk/birds-and-wildlife/goldeneye">gągoł</a>.</p>
+        <p>Historia —
+          <a href="https://www.fao.org/poultry-production-products/production/poultry-species/ducks/en">FAO</a> i
+          <a href="https://livestock.extension.wisc.edu/articles/the-origin-of-ducks/">University of Wisconsin–Madison</a>.
+          Ciekawostki według Cornell Lab of Ornithology —
+          <a href="https://www.allaboutbirds.org/guide/mallard/sounds">głos krzyżówki</a>,
+          <a href="https://www.allaboutbirds.org/guide/Common_Goldeneye/">pisklęta gągoła</a> i
+          <a href="https://www.allaboutbirds.org/guide/northern_shoveler/">dziób płaskonosa</a>.</p>
+      </details>
+      <a href="#start">Wróć na początek</a>
+    </div>
+  </footer>
+
+  <dialog aria-labelledby="nazwa">
+    <button id="zamknij" aria-label="Zamknij opis">×</button>
+    <img alt="">
+    <div>
+      <h2 id="nazwa"></h2>
+      <i></i>
+      <p></p>
+    </div>
+  </dialog>
+</body>
+</html>
